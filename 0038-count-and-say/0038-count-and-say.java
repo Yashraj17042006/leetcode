@@ -1,25 +1,24 @@
 class Solution {
     public String countAndSay(int n) {
-        String result = "1";
-        for (int i = 2; i <= n; i++) {
-            StringBuilder sb = new StringBuilder();
-            int j = 0;
-            while (j < result.length()) {
-                char ch = result.charAt(j);
-                int count = 0;
-                while (j < result.length() && result.charAt(j) == ch) {
-                    count++;
-                    j++;
-                }
-
-                sb.append(count).append(ch);
+        return helper(n);
+    }
+    public String helper(int n){
+        if(n==1)
+        return "1";
+    
+     String prev = helper(n - 1);
+        StringBuilder result = new StringBuilder();
+        int count = 1;
+        for (int i = 0; i < prev.length(); i++) {
+            if (i + 1 < prev.length() && prev.charAt(i) == prev.charAt(i + 1)) {
+                count++;
+            } else {
+                result.append(count).append(prev.charAt(i));
+                count = 1;
             }
-
-            result = sb.toString();
         }
         
-        return result;
-    }
-}
+        return result.toString();
 
-                  
+}
+}
