@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Yashraj17042006/leetcode/tree/master/0011-container-with-most-water) |
+| [0397-integer-replacement](https://github.com/Yashraj17042006/leetcode/tree/master/0397-integer-replacement) |
 | [1903-largest-odd-number-in-string](https://github.com/Yashraj17042006/leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/Yashraj17042006/leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Yashraj17042006/leetcode/tree/master/0342-power-of-four) |
+| [0397-integer-replacement](https://github.com/Yashraj17042006/leetcode/tree/master/0397-integer-replacement) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Yashraj17042006/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Sliding Window
 |  |
@@ -217,10 +219,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/Yashraj17042006/leetcode/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/Yashraj17042006/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/Yashraj17042006/leetcode/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/Yashraj17042006/leetcode/tree/master/0509-fibonacci-number) |
 ## Simulation
 |  |
