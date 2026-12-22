@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Yashraj17042006/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Yashraj17042006/leetcode/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/Yashraj17042006/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/Yashraj17042006/leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Yashraj17042006/leetcode/tree/master/0088-merge-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Yashraj17042006/leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Yashraj17042006/leetcode/tree/master/0162-find-peak-element) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Yashraj17042006/leetcode/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/Yashraj17042006/leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Yashraj17042006/leetcode/tree/master/0342-power-of-four) |
 | [0397-integer-replacement](https://github.com/Yashraj17042006/leetcode/tree/master/0397-integer-replacement) |
@@ -235,4 +237,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Yashraj17042006/leetcode/tree/master/0258-add-digits) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Yashraj17042006/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
