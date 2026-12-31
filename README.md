@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Yashraj17042006/leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Yashraj17042006/leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Yashraj17042006/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Yashraj17042006/leetcode/tree/master/0047-permutations-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Yashraj17042006/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Yashraj17042006/leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Yashraj17042006/leetcode/tree/master/0088-merge-sorted-array) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Yashraj17042006/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Yashraj17042006/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Yashraj17042006/leetcode/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/Yashraj17042006/leetcode/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/Yashraj17042006/leetcode/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Yashraj17042006/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Yashraj17042006/leetcode/tree/master/0242-valid-anagram) |
@@ -244,5 +246,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/Yashraj17042006/leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Yashraj17042006/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Yashraj17042006/leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Yashraj17042006/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
