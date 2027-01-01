@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Yashraj17042006/leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Yashraj17042006/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Yashraj17042006/leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Yashraj17042006/leetcode/tree/master/0326-power-of-three) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Yashraj17042006/leetcode/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/Yashraj17042006/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Yashraj17042006/leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Yashraj17042006/leetcode/tree/master/0342-power-of-four) |
 | [0397-integer-replacement](https://github.com/Yashraj17042006/leetcode/tree/master/0397-integer-replacement) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Yashraj17042006/leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Yashraj17042006/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Yashraj17042006/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Yashraj17042006/leetcode/tree/master/0509-fibonacci-number) |
