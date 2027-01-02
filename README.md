@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Yashraj17042006/leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Yashraj17042006/leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2594-minimum-time-to-repair-cars](https://github.com/Yashraj17042006/leetcode/tree/master/2594-minimum-time-to-repair-cars) |
+| [2596-check-knight-tour-configuration](https://github.com/Yashraj17042006/leetcode/tree/master/2596-check-knight-tour-configuration) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Yashraj17042006/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Math
 |  |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Yashraj17042006/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [2596-check-knight-tour-configuration](https://github.com/Yashraj17042006/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Ternary Search
 |  |
 | ------- |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Yashraj17042006/leetcode/tree/master/0258-add-digits) |
+| [2596-check-knight-tour-configuration](https://github.com/Yashraj17042006/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Number Theory
 |  |
 | ------- |
@@ -258,4 +261,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Yashraj17042006/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Yashraj17042006/leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Yashraj17042006/leetcode/tree/master/0078-subsets) |
+## Depth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Yashraj17042006/leetcode/tree/master/2596-check-knight-tour-configuration) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Yashraj17042006/leetcode/tree/master/2596-check-knight-tour-configuration) |
 <!---LeetCode Topics End-->
